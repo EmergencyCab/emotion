@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="600" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<style>
+.emotion-segment { stroke: #000; stroke-width: 1; }
+.emotion-label { font-family: Arial, sans-serif; font-size: 12px; fill: #fff; }
+.time-label { font-family: Arial, sans-serif; font-size: 10px; fill: #333; }
+.title { font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #333; }
+.legend-text { font-family: Arial, sans-serif; font-size: 12px; fill: #333; }
+</style>
+</defs>
+<rect width="1200" height="600" fill="#f5f5f5"/>
+<text x="600.0" y="30" text-anchor="middle" class="title">
+Emotion Timeline Analysis</text>
+<rect x="60.0" y="80" width="50.75194395806352" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="85.37597197903176" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<rect x="110.75194395806352" y="80" width="16.113877030958093" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<rect x="126.86582098902163" y="80" width="80.94290189631457" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="167.3372719371789" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<rect x="207.8087228853362" y="80" width="16.798516327780213" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<rect x="224.60723921311643" y="80" width="7.089761144533266" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="231.69700035764967" y="80" width="17.978896329812244" height="100" 
+fill="#ff0000" class="emotion-segment"/>
+<rect x="249.67589668746191" y="80" width="7.1005972176664764" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="256.7764939051284" y="80" width="17.975849889322838" height="100" 
+fill="#00ffff" class="emotion-segment"/>
+<rect x="274.75234379445124" y="80" width="7.067375591316794" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="281.81971938576805" y="80" width="75.90399292048934" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<text x="319.77171584601274" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">happy</text>
+<rect x="357.72371230625737" y="80" width="15.328107478648983" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="373.0518197849064" y="80" width="55.3973415164943" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<text x="400.75049054315355" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">happy</text>
+<rect x="428.4491613014007" y="80" width="13.492337864746933" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="441.9414991661476" y="80" width="6.43967388161633" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<rect x="448.3811730477639" y="80" width="109.2946774360647" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="503.0285117657963" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<rect x="557.6758504838286" y="80" width="17.995285408394505" height="100" 
+fill="#00ffff" class="emotion-segment"/>
+<rect x="575.6711358922231" y="80" width="69.46377916334325" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="610.4030254738948" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<rect x="645.1349150555664" y="80" width="5.1709085428536286" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<rect x="650.30582359842" y="80" width="10.28408896655987" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="660.5899125649798" y="80" width="9.00379342898283" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<rect x="669.5937059939627" y="80" width="5.164410755227485" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<rect x="674.7581167491902" y="80" width="5.096232188325295" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="679.8543489375155" y="80" width="9.042317404285594" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<rect x="688.8966663418009" y="80" width="8.346147908649131" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="697.2428142504502" y="80" width="17.980149612292067" height="100" 
+fill="#ff0000" class="emotion-segment"/>
+<rect x="715.2229638627423" y="80" width="41.81345618691376" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="736.1296919561992" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<rect x="757.0364200496559" y="80" width="39.19222552100533" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<rect x="796.2286455706612" y="80" width="13.545939792345372" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<rect x="809.7745853630067" y="80" width="56.544846955017206" height="100" 
+fill="#0064ff" class="emotion-segment"/>
+<text x="838.0470088405153" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">sad</text>
+<rect x="866.319432318024" y="80" width="68.22707857479502" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<text x="900.4329716054216" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">happy</text>
+<rect x="934.546510892819" y="80" width="25.029420092092696" height="100" 
+fill="#ff00ff" class="emotion-segment"/>
+<rect x="959.5759309849116" y="80" width="8.293297950538582" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<rect x="967.8692289354502" y="80" width="91.33323065462531" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="1013.5358442627629" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<rect x="1059.2024595900755" y="80" width="19.906194127278976" height="100" 
+fill="#ffd700" class="emotion-segment"/>
+<rect x="1079.1086537173546" y="80" width="60.891346282645436" height="100" 
+fill="#ffffff" class="emotion-segment"/>
+<text x="1109.5543268586773" y="130.0" text-anchor="middle" alignment-baseline="middle" class="emotion-label">neutral</text>
+<line x1="60.0" y1="180" x2="60.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="60.0" y="205" text-anchor="middle" class="time-label">
+0s</text>
+<line x1="168.0" y1="180" x2="168.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="168.0" y="205" text-anchor="middle" class="time-label">
+5s</text>
+<line x1="276.0" y1="180" x2="276.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="276.0" y="205" text-anchor="middle" class="time-label">
+11s</text>
+<line x1="384.0" y1="180" x2="384.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="384.0" y="205" text-anchor="middle" class="time-label">
+16s</text>
+<line x1="492.0" y1="180" x2="492.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="492.0" y="205" text-anchor="middle" class="time-label">
+22s</text>
+<line x1="600.0" y1="180" x2="600.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="600.0" y="205" text-anchor="middle" class="time-label">
+28s</text>
+<line x1="708.0" y1="180" x2="708.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="708.0" y="205" text-anchor="middle" class="time-label">
+33s</text>
+<line x1="816.0" y1="180" x2="816.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="816.0" y="205" text-anchor="middle" class="time-label">
+39s</text>
+<line x1="924.0" y1="180" x2="924.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="924.0" y="205" text-anchor="middle" class="time-label">
+44s</text>
+<line x1="1032.0" y1="180" x2="1032.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="1032.0" y="205" text-anchor="middle" class="time-label">
+50s</text>
+<line x1="1140.0" y1="180" x2="1140.0" y2="190" 
+stroke="#999" stroke-width="1"/>
+<text x="1140.0" y="205" text-anchor="middle" class="time-label">
+56s</text>
+<text x="60" y="230" class="title">Legend:</text>
+<rect x="60" y="240" width="20" height="15" fill="#ffffff" stroke="#000"/>
+<text x="85" y="252" class="legend-text">
+neutral: 30.7s (54.8%)</text>
+<rect x="210" y="240" width="20" height="15" fill="#ffd700" stroke="#000"/>
+<text x="235" y="252" class="legend-text">
+happy: 12.6s (22.5%)</text>
+<rect x="360" y="240" width="20" height="15" fill="#0064ff" stroke="#000"/>
+<text x="385" y="252" class="legend-text">
+sad: 7.7s (13.7%)</text>
+<rect x="510" y="240" width="20" height="15" fill="#00ffff" stroke="#000"/>
+<text x="535" y="252" class="legend-text">
+surprise: 1.9s (3.3%)</text>
+<rect x="60" y="265" width="20" height="15" fill="#ff0000" stroke="#000"/>
+<text x="85" y="277" class="legend-text">
+angry: 1.9s (3.3%)</text>
+<rect x="210" y="265" width="20" height="15" fill="#ff00ff" stroke="#000"/>
+<text x="235" y="277" class="legend-text">
+fear: 1.3s (2.3%)</text>
+<text x="60" y="330" class="legend-text">
+Total Duration: 56.0s | 
+Dominant Emotion: Neutral (54.8%) | 
+Segments: 35</text>
+</svg>
